@@ -1,0 +1,43 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Privacy Policy - RigThis</title>
+     <style>
+         body {
+             font-family: sans-serif;
+             line-height: 1.6;
+             max-width: 800px;
+             margin: 40px auto;
+             padding: 0 20px;
+             color: #333;
+         }
+         h1 { color: #000; }
+         h2 { color: #444; border-bottom: 1px solid #eee; padding-bottom: 10px; }
+         .last-updated { font-style: italic; color: #666; }
+     </style>
+ </head>
+ <body>
+     <h1>Privacy Policy for RigThis</h1>
+     <p class="last-updated">Last Updated: APRIL 2, 2026</p>
+​
+     <h2>Introduction</h2>
+     <p>RigThis ("the App") is a specialized calculation tool for the entertainment rigging industry. We value your privacy and are committed to protecting it. This Privacy Policy explains our practices regarding user information.</p>
+​
+     <h2>1. No Data Collection</h2>
+     <p>The App does not collect, store, or transmit any personal information, location data, or usage statistics. All calculations are performed locally on your device.</p>
+​
+     <h2>2. No Internet Required</h2>
+     <p>The App does not require an internet connection to function and does not connect to any external servers.</p>
+​
+     <h2>3. Data Storage</h2>
+     <p>The App allows you to save project and venue specifications. This data is stored strictly on your device's local storage and is never uploaded to a cloud or shared with third parties. You can delete this data at any time by clearing the App's storage or deleting individual projects.</p>
+​
+     <h2>4. Changes to This Policy</h2>
+     <p>We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page.</p>
+​
+     <h2>Contact Us</h2>
+     <p>If you have any questions about this Privacy Policy, you can contact us at: [SALES@CIRCUXSYSTEMS.COM]</p>
+ </body>
+ </html>
